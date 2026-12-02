@@ -1,4 +1,4 @@
-<!DOCTYPE html>
+﻿<!DOCTYPE html>
 <html lang="pt-BR">
 <head>
   <meta charset="UTF-8" />
@@ -78,7 +78,13 @@
     /* CARDS — horizontais/retangulares */
     .apps-grid {
       display: flex; flex-direction: column; gap: 10px;
-      width: 100%; max-width: 420px;
+      width: 100%; max-width: 500px;
+    }
+    .apps-row {
+      display: flex; gap: 10px;
+    }
+    .apps-row .app-card {
+      flex: 1; min-width: 0; padding: 14px 12px;
     }
     .app-card {
       position: relative;
@@ -148,6 +154,22 @@
 
     <div class="apps-grid">
 
+      <a class="app-card" href="https://retirada-facilities-ambev.vercel.app/#/admin" target="_blank" rel="noopener">
+        <svg class="app-icon" viewBox="0 0 44 44" fill="none" xmlns="http://www.w3.org/2000/svg">
+          <circle cx="22" cy="22" r="21" fill="#050b18" stroke="white" stroke-width="1.8"></circle>
+          <path d="M22 13 L31 18 L31 26 L22 31 L13 26 L13 18 Z" stroke="white" stroke-width="1.8" fill="none"></path>
+          <line x1="22" y1="13" x2="22" y2="31" stroke="white" stroke-width="1.5"></line>
+          <line x1="13" y1="18" x2="31" y2="18" stroke="white" stroke-width="1.5"></line>
+        </svg>
+        <div class="app-info">
+          <div class="app-name">Entrega de Produtos</div>
+          <div class="app-desc">Sistema de retirada e controle de entregas de produtos Ambev.</div>
+        </div>
+        <div class="app-btn">Acessar &#x2192;</div>
+      </a>
+
+      <div class="apps-row">
+
       <a class="app-card" href="https://gestao-pta-ambev.vercel.app/" target="_blank" rel="noopener">
         <svg class="app-icon" viewBox="0 0 44 44" fill="none" xmlns="http://www.w3.org/2000/svg">
           <circle cx="22" cy="22" r="21" fill="#050b18" stroke="white" stroke-width="1.8"/>
@@ -171,6 +193,8 @@
         </div>
         <div class="app-btn">Acessar →</div>
       </a>
+
+      </div>
 
     </div>
 
